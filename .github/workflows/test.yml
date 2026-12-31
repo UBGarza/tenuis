@@ -85,4 +85,8 @@ jobs:
           for target in x86_64-pc-windows-msvc aarch64-apple-darwin x86_64-unknown-linux-gnu; do
             cargo +stable clippy --locked --all-targets --target "$target" -- -D warnings
           done
+      - name: Documentation and package
+        run: |
+          RUSTDOCFLAGS="-D warnings" cargo +stable doc --locked --no-deps
+          cargo +stable package --locked
       - run: shellcheck -e SC1091,SC2015 scripts/*.sh scripts/*/*.sh

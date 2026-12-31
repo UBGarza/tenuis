@@ -6,15 +6,15 @@ tenuis loads an ONNX Runtime library that you supply, from a path you give. It r
 
 It runs models on the CPU, on Windows (x86-64), Linux (x86-64) and macOS (Apple silicon).
 
-**Status:** 0.1.0 is the first release, and the API can still change. CPU inference works on Windows, Linux and Apple silicon Macs, and matches Python's ONNX Runtime with three models: text embeddings, search ranking and image classification.
+**Status:** this is an early release, and the API can still change. CPU inference works on Windows, Linux and Apple silicon Macs, and matches Python's ONNX Runtime with three models: text embeddings, search ranking and image classification.
 
 You need ONNX Runtime 1.32.0 or newer, for example from [Microsoft's releases](https://github.com/microsoft/onnxruntime/releases), and Rust 1.88 or newer. tenuis refuses older versions of ONNX Runtime, and has only been tested with 1.32.0. A program can use only one ONNX Runtime library. Intel Macs aren't supported.
 
-tenuis isn't on crates.io. Add it to your `Cargo.toml` from GitHub:
+Add tenuis to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-tenuis = { git = "https://github.com/UBGarza/tenuis", tag = "v0.1.0" }
+tenuis = "0.1.1"
 ```
 
 Then load a model and run it:
@@ -41,7 +41,7 @@ cargo run --release --example search -- /path/to/libonnxruntime.so "$model"
 
 On Windows, run the same in Git Bash, with the path to `onnxruntime.dll`.
 
-To read the API documentation, run `cargo doc --no-deps --open`.
+The API documentation is on [docs.rs](https://docs.rs/tenuis). [The changelog](CHANGELOG.md) lists what changed in each version.
 
 ## tenuis or ort?
 
