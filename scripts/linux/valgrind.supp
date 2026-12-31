@@ -1,0 +1,19 @@
+# Reports that aren't about tenuis, seen with ONNX Runtime 1.32.0 on Debian 12.
+
+# glibc's loader compares text 8 bytes at a time while it opens a library.
+{
+   glibc-loader-reads-whole-words
+   Memcheck:Addr8
+   fun:strncmp
+   fun:is_dst
+}
+
+# ONNX Runtime copies a value onto itself while it creates its environment.
+{
+   onnxruntime-copies-onto-itself-at-startup
+   Memcheck:Overlap
+   fun:__memcpy_chk
+   obj:*/libonnxruntime.so.*
+   ...
+   fun:*tenuis*runtime*create_env*
+}

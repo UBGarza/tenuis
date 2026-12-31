@@ -1,0 +1,5 @@
+bindings/onnxruntime-*/** -text
+bindings/stubs/* text eol=lf
+src/sys/*.rs text eol=lf
+*.sh text eol=lf
+tests/fixtures/** -text

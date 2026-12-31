@@ -1,0 +1,25 @@
+[package]
+name = "tenuis"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "A minimal, inference-only Rust interface to Microsoft ONNX Runtime"
+license = "MIT"
+repository = "https://github.com/UBGarza/tenuis"
+publish = false # not on crates.io
+# Microsoft's license in /bindings stays in: the bindings in src/sys are made from its headers.
+exclude = [
+    "/bindings/stubs",
+    "/bindings/*/include",
+    "/bindings/*/SHA256SUMS",
+    "/scripts",
+    "/CONTRIBUTING.md",
+    "/TESTING.md",
+    "/THREAD-SAFETY.md",
+]
+
+[dependencies]
+libloading = "0.9.1"
+
+[dev-dependencies]
+serde_json = "1"

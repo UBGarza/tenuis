@@ -1,0 +1,7 @@
+/target
+/benchmarks/
+/docs/
+CLAUDE.md
+CLAUDE.local.md
+*.onnx
+!/tests/fixtures/*.onnx

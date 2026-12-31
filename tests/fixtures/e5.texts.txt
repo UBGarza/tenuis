@@ -1,0 +1,44 @@
+query: gardening
+query: news and politics
+query: how do I grow tomatoes on a balcony
+query: car repair
+query: receta de pan casero
+query: comment réparer un vélo
+query: Wettervorhersage für morgen
+query: 東京の天気
+query: 如何学习弹吉他
+query: كيف أتعلم الطبخ
+query: как починить кран
+query: हिंदी में गणित सीखें
+query: 김치 만드는 법
+query: a
+query: 😀 🎸 🚲
+query: C++ vs. Rust: which is faster?!
+passage: Tomatoes need at least six hours of sun a day. Water them in the morning, and feed them once the first fruits appear.
+passage: Raised beds warm up earlier in spring and drain better than open ground, but they dry out faster in summer.
+passage: To change a flat tyre, loosen the wheel nuts before you lift the car, then remove them and swap the wheel.
+passage: The council voted on Tuesday to approve next year's budget after a debate that lasted more than five hours.
+passage: This lesson covers the first three chords every guitar beginner should learn: G, C and D.
+passage: A process has its own memory, while threads in the same process share it.
+passage: Mezcla la harina, el agua, la sal y la levadura. Deja reposar la masa durante una hora antes de hornearla.
+passage: Pour réparer une crevaison, démontez le pneu, trouvez le trou et collez une rustine sur la chambre à air.
+passage: Morgen wird es im Norden regnerisch und windig, im Süden bleibt es sonnig bei bis zu 24 Grad.
+passage: Misture os ovos com o açúcar e leve ao forno por quarenta minutos.
+passage: Il treno per Milano parte alle nove e arriva poco prima di mezzogiorno.
+passage: De fiets heeft nieuwe remmen nodig voordat je er weer mee de weg op gaat.
+passage: Zupa ogórkowa smakuje najlepiej następnego dnia po ugotowaniu.
+passage: Yarın sabah erken kalkıp dağa tırmanacağız.
+passage: Trồng rau trên ban công cần nhiều nắng và đất thoát nước tốt.
+passage: 明日の東京は晴れのち曇り、最高気温は二十度の見込みです。
+passage: 学习吉他最重要的是每天练习，哪怕只有十分钟。
+passage: 김치는 배추를 소금에 절인 다음 양념을 발라 발효시켜 만듭니다.
+passage: يحتاج الأرز إلى نقعه في الماء نصف ساعة قبل طهيه.
+passage: כדי להכין לחם טוב צריך סבלנות ותנור חם.
+passage: Перед ремонтом крана обязательно перекройте воду.
+passage: Πριν φυτέψετε τις ντομάτες, ανακατέψτε κομπόστ στο χώμα.
+passage: गणित सीखने का सबसे अच्छा तरीका रोज़ अभ्यास करना है।
+passage: ก่อนปลูกผักควรพรวนดินและผสมปุ๋ยหมัก
+passage: Prices: $1,299.99 (was €1.450,00) — save 10% until 31/12!
+passage: fn main() { println!("Hello, world!"); }
+passage: WHY ARE ALL THESE LETTERS CAPITALS, and why does it stop here
+passage: The old lighthouse stands on a narrow strip of rock, two miles from the nearest village. Its keeper used to row across every Friday to buy bread, lamp oil and the newspaper. In winter the sea was often too rough, so the family kept a store of flour, dried fish and potatoes. When electric light arrived in the 1950s, the lamp no longer needed someone to tend it through the night. The keeper stayed for another twelve years, recording the weather and helping boats that lost their way in fog. Today volunteers open the tower to visitors on summer weekends, and the entrance fee pays for paint and new glass. From the top you can see seals on the sandbank, fishing boats heading out, and on clear days the mountains to the north. Children like the spiral staircase best, although most of them count a different number of steps each time. The volunteers say there are one hundred and forty-two, but they admit that nobody has checked for a while. Last spring a storm tore off part of the roof, and it took three months to find a builder willing to work there. The new roof is made of copper, which will slowly turn green like the one it replaced.
